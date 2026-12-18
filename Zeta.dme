@@ -1,0 +1,37 @@
+// BEGIN_INTERNALS
+/*
+FILE: hair_super_saiyajin.dmi
+DIR:
+MAP_ICON_TYPE: 0
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+#define DEBUG
+// END_PREFERENCES
+// BEGIN_INCLUDE
+#include "battle_system.dm"
+#include "CHANGAWN.dm"
+#include "Combat.dm"
+#include "damage.dm"
+#include "death.dm"
+#include "DSFS(1).dm"
+#include "hair.dm"
+#include "Level.dm"
+#include "mobs.dm"
+#include "new_char_handling.dm"
+#include "objs.dm"
+#include "Police.dm"
+#include "races.dm"
+#include "randMob.dm"
+#include "randTurf.dm"
+#include "s_missle.dm"
+#include "skills.dm"
+#include "Spam.dm"
+#include "turfs.dm"
+#include "Zeta.dm"
+#include "map.dmp"
+// END_INCLUDE
